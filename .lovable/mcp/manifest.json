@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sdk_version": "0.20.0",
+  "path": "/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "mcp": {
+    "server": {
+      "name": "aadi-farmos-mcp",
+      "version": "0.1.0",
+      "title": "Aadi FarmOS MCP"
+    },
+    "tools": [
+      {
+        "name": "app_info",
+        "title": "About Aadi FarmOS",
+        "description": "Returns a description of the Aadi FarmOS app: what it does, its main modules, and how its data is stored.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "list_report_templates",
+        "title": "List report templates",
+        "description": "Lists the 11 report templates Aadi FarmOS can generate offline (PDF, CSV, Print).",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}
